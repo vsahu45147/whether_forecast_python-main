@@ -1,0 +1,15 @@
+{
+  "type": "features",
+  "properties": {
+    "name": "Mount Ruapehu",
+    "elevation_m": 2797
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      175.55890560150146,
+      -39.28834275351452,
+      2797
+    ]
+  }
+}
